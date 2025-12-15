@@ -1,0 +1,224 @@
+#######################################
+###########Basis information###########
+#######################################
+mmax= 6
+Number of sites: 10
+Dimension of local Hilbert space: 13
+V6 Strength -1.0
+all m-states are considered
+only nearest-neighbour interactions
+
+#################################################################################
+##################################
+####Calculate free rotor chain####
+##################################
+
+Sweep 1 E= 4.8299796672e+00 error= 2.0604020905e+02 MaxBondDim= 10 
+Sweep 2 E= 2.0377175107e+00 error= 1.3702891307e+00 MaxBondDim= 10 
+Sweep 3 E= 9.9155596497e-01 error= 1.0550705989e+00 MaxBondDim= 9 
+Sweep 4 E= 2.4843892905e-02 error= 3.8911457063e+01 MaxBondDim= 7 
+Sweep 5 E= -1.3051788772e-01 error= 1.1903485671e+00 MaxBondDim= 3 
+Sweep 6 E= -1.3874461788e-01 error= 5.9294048975e-02 MaxBondDim= 1 
+Sweep 7 E= -1.3882386182e-01 error= 5.7082361244e-04 MaxBondDim= 1 
+Sweep 8 E= -1.3883368834e-01 error= 7.0779022443e-05 MaxBondDim= 1 
+Sweep 9 E= -1.3883496007e-01 error= 9.1600304798e-06 MaxBondDim= 1 
+Sweep 10 E= -1.3883523305e-01 error= 1.9662170148e-06 MaxBondDim= 1 
+Sweep 11 E= -1.3883531205e-01 error= 5.6900930705e-07 MaxBondDim= 1 
+Convergence reached after sweep 11
+Max. bond dimension: 1
+
+Final energy = -0.13883531 
+
+Initial state calculated
+###############################################################################
+
+##################################
+########g= 0.0 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -1.3883533582e-01 error= 7.2037772619e+03 MaxBondDim= 1 
+Sweep 2 E= -1.3883534315e-01 error= 5.2767596022e-08 MaxBondDim= 1 
+Convergence reached after sweep 2
+
+Max. bond dimension: 1
+
+Final energy = -0.13883534 
+
+##################################
+########g= 0.1 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -1.4504117171e-01 error= 6.8955940535e+03 MaxBondDim= 1 
+Sweep 2 E= -1.9494298219e-01 error= 2.5598156915e-01 MaxBondDim= 3 
+Sweep 3 E= -1.9496660679e-01 error= 1.2117254765e-04 MaxBondDim= 3 
+Sweep 4 E= -1.9496743816e-01 error= 4.2641549240e-06 MaxBondDim= 3 
+Sweep 5 E= -1.9496748571e-01 error= 2.4389977652e-07 MaxBondDim= 3 
+Convergence reached after sweep 5
+
+Max. bond dimension: 3
+
+Final energy = -0.19496749 
+
+##################################
+########g= 0.2 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -3.6464550686e-01 error= 2.7433894747e+03 MaxBondDim= 3 
+Sweep 2 E= -3.6466020702e-01 error= 4.0311941695e-05 MaxBondDim= 3 
+Sweep 3 E= -3.6466086196e-01 error= 1.7960166890e-06 MaxBondDim= 3 
+Sweep 4 E= -3.6466091914e-01 error= 1.5679856631e-07 MaxBondDim= 3 
+Convergence reached after sweep 4
+
+Max. bond dimension: 3
+
+Final energy = -0.36466092 
+
+##################################
+########g= 0.30000000000000004 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -6.5217611650e-01 error= 1.5343281528e+03 MaxBondDim= 3 
+Sweep 2 E= -6.5364871110e-01 error= 2.2528838211e-03 MaxBondDim= 5 
+Sweep 3 E= -6.5365089686e-01 error= 3.3439150182e-06 MaxBondDim= 5 
+Sweep 4 E= -6.5365104366e-01 error= 2.2458542209e-07 MaxBondDim= 5 
+Convergence reached after sweep 4
+
+Max. bond dimension: 5
+
+Final energy = -0.65365104 
+
+##################################
+########g= 0.4 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -1.0711350898e+00 error= 9.3458905850e+02 MaxBondDim= 5 
+Sweep 2 E= -1.0730639345e+00 error= 1.7975114250e-03 MaxBondDim= 6 
+Sweep 3 E= -1.0731972660e+00 error= 1.2423767883e-04 MaxBondDim= 6 
+Sweep 4 E= -1.0732037609e+00 error= 6.0518872357e-06 MaxBondDim= 6 
+Sweep 5 E= -1.0732036579e+00 error= 9.5994393661e-08 MaxBondDim= 6 
+Convergence reached after sweep 5
+
+Max. bond dimension: 6
+
+Final energy = -1.07320366 
+
+##################################
+########g= 0.5 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -1.6430387734e+00 error= 6.0962836360e+02 MaxBondDim= 6 
+Sweep 2 E= -1.6441904811e+00 error= 7.0047096442e-04 MaxBondDim= 7 
+Sweep 3 E= -1.6442578580e+00 error= 4.0977101716e-05 MaxBondDim= 7 
+Sweep 4 E= -1.6442631974e+00 error= 3.2472642955e-06 MaxBondDim= 7 
+Sweep 5 E= -1.6442632429e+00 error= 2.7693964947e-08 MaxBondDim= 7 
+Convergence reached after sweep 5
+
+Max. bond dimension: 7
+
+Final energy = -1.64426324 
+
+##################################
+########g= 0.6000000000000001 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -2.3867565277e+00 error= 4.1997863833e+02 MaxBondDim= 7 
+Sweep 2 E= -2.3880749795e+00 error= 5.5209816553e-04 MaxBondDim= 8 
+Sweep 3 E= -2.3881499081e+00 error= 3.1375175341e-05 MaxBondDim= 8 
+Sweep 4 E= -2.3881596296e+00 error= 4.0706849305e-06 MaxBondDim= 8 
+Sweep 5 E= -2.3881610888e+00 error= 6.1103526355e-07 MaxBondDim= 8 
+Convergence reached after sweep 5
+
+Max. bond dimension: 8
+
+Final energy = -2.38816109 
+
+##################################
+########g= 0.7000000000000001 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -3.2802162397e+00 error= 3.0585795049e+02 MaxBondDim= 8 
+Sweep 2 E= -3.2806868217e+00 error= 1.4344007242e-04 MaxBondDim= 9 
+Sweep 3 E= -3.2807146365e+00 error= 8.4783011584e-06 MaxBondDim= 9 
+Sweep 4 E= -3.2807175978e+00 error= 9.0261408403e-07 MaxBondDim= 9 
+Convergence reached after sweep 4
+
+Max. bond dimension: 9
+
+Final energy = -3.28071760 
+
+##################################
+########g= 0.8 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -4.2721900891e+00 error= 2.3507198162e+02 MaxBondDim= 9 
+Sweep 2 E= -4.2721580817e+00 error= 7.4920851586e-06 MaxBondDim= 9 
+Sweep 3 E= -4.2721735947e+00 error= 3.6311861989e-06 MaxBondDim= 9 
+Sweep 4 E= -4.2721748240e+00 error= 2.8773013536e-07 MaxBondDim= 9 
+Convergence reached after sweep 4
+
+Max. bond dimension: 9
+
+Final energy = -4.27217482 
+
+##################################
+########g= 0.9 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -5.3302813626e+00 error= 1.8860735728e+02 MaxBondDim= 8 
+Sweep 2 E= -5.3302736997e+00 error= 1.4376231178e-06 MaxBondDim= 8 
+Sweep 3 E= -5.3302797966e+00 error= 1.1438312479e-06 MaxBondDim= 8 
+Sweep 4 E= -5.3302807126e+00 error= 1.7184670949e-07 MaxBondDim= 8 
+Convergence reached after sweep 4
+
+Max. bond dimension: 8
+
+Final energy = -5.33028071 
+
+##################################
+########g= 1.0 ########
+##################################
+
+####DMRG calculation####
+Construct MPO
+Start DMRG run
+Sweep 1 E= -6.4380657174e+00 error= 1.5632615601e+02 MaxBondDim= 8 
+Sweep 2 E= -6.4381289356e+00 error= 9.8193346750e-06 MaxBondDim= 8 
+Sweep 3 E= -6.4381330058e+00 error= 6.3220776736e-07 MaxBondDim= 8 
+Convergence reached after sweep 3
+
+Max. bond dimension: 8
+
+Final energy = -6.43813301 
+
+
+Calculation finished.
