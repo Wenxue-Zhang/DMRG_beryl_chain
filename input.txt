@@ -1,12 +1,12 @@
 #Basis size#
-m=	6	# equals N for DVR
+m=	15	# equals N for DVR
 
 #Number of sites#
 Nsites=	10
 Nbond= 200
 Nsweep=	100
 ecutoff=	1e-6
-SVD=	10e-6
+SVD=	1e-6
 
 #Interaction strength#
 gstart=	0.0
@@ -28,4 +28,4 @@ strength=	0.0
 Nstates=	0
 
 # cos 6 phi local potential
-V6strength= -1.0  # test 10 to 100
+V6strength= -40.0  # test 10 to 100
